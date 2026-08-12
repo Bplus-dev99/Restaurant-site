@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Reservations — Elaia | Book a Table in Limassol</title>
+    <meta
+      name="description"
+      content="Reserve a table at Elaia, Limassol. Open Tuesday to Sunday; tables are held for the whole evening. Book online or call +357 25 761 480."
+    />
+    <meta name="theme-color" content="#faf7f1" />
+    <link rel="canonical" href="https://elaia-cy.example/reservations.html" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="script.js" />
+
+    <!-- Open Graph: controls the preview card when the link is shared -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Elaia" />
+    <meta
+      property="og:title"
+      content="Reservations — Elaia | Book a Table in Limassol"
+    />
+    <meta
+      property="og:description"
+      content="Reserve a table at Elaia, Limassol. Open Tuesday to Sunday; tables are held for the whole evening. Book online or call +357 25 761 480."
+    />
+    <meta
+      property="og:url"
+      content="https://elaia-cy.example/reservations.html"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header" id="siteHeader">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html" aria-label="Elaia — home">
+          <span class="brand__name">Elaia</span
+          ><span class="brand__sub">Limassol</span>
+        </a>
+
+        <button
+          class="nav__toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="navMenu"
+          aria-label="Open menu"
+        >
+          <span class="nav__bar"></span>
+          <span class="nav__bar"></span>
+          <span class="nav__bar"></span>
+        </button>
+
+        <div class="nav__panel" id="navMenu">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Home</a></li>
+            <li><a href="menu.html" class="nav__link">Menu</a></li>
+            <li><a href="about.html" class="nav__link">About</a></li>
+            <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+            <li>
+              <a
+                href="reservations.html"
+                class="nav__link is-current"
+                aria-current="page"
+                >Reservations</a
+              >
+            </li>
+            <li><a href="contact.html" class="nav__link">Contact</a></li>
+          </ul>
+          <a class="btn btn--primary btn--sm nav__cta" href="reservations.html"
+            >Reserve a table</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="pagehero pagehero--compact">
+        <div class="pagehero__media">
+          <img
+            src="https://images.unsplash.com/photo-1511081692775-05d0f180a065?auto=format&fit=crop&w=1600&h=900&q=72"
+            srcset="
+              https://images.unsplash.com/photo-1511081692775-05d0f180a065?auto=format&fit=crop&w=1600&h=900&q=72  1600w,
+              https://images.unsplash.com/photo-1511081692775-05d0f180a065?auto=format&fit=crop&w=3200&h=1800&q=72 3200w
+            "
+            sizes="100vw"
+            alt="A table laid with glassware and linen before service"
+            width="1600"
+            height="900"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+        <div class="container pagehero__inner">
+          <p class="eyebrow">Reservations</p>
+          <h1>Book a table.</h1>
+          <p class="pagehero__lede">
+            Tuesday to Sunday. Tables are yours for the whole evening — we do
+            not seat them twice.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container res__grid">
+          <div class="res__form-wrap reveal">
+            <h2 class="res__h">Request a reservation</h2>
+            <p class="res__intro">
+              We reply by email within a few hours during opening times. For
+              same-day bookings or parties over eight, please call us on
+              <a href="tel:+35725761480">+357 25 761 480</a>.
+            </p>
+
+            <!--
+        PROTOTYPE NOTE
+        ==============
+        This form does NOT submit anywhere. Validation and the success
+        message are client-side only — no reservation is actually made or
+        stored, and js/script.js says so in the console on submit.
+
+        To make it real, pick one:
+          a) Add action="https://…" method="post" pointing at a form service
+             (Formspree / Basin / Netlify Forms), and delete the simulated
+             success branch in script.js.
+          b) POST to a booking provider's API (OpenTable, ResDiary, Quandoo)
+             from a small server-side endpoint — never from the browser,
+             since that would expose the API key.
+        Until then this must not be presented to guests as a live booking.
+      -->
+            <form class="form" id="resForm" novalidate>
+              <div class="field-row">
+                <div class="field">
+                  <label for="name"
+                    >Full name
+                    <span class="req" aria-hidden="true">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    autocomplete="name"
+                    required
+                    aria-describedby="nameErr"
+                  />
+                  <p class="field__err" id="nameErr" role="alert"></p>
+                </div>
+                <div class="field">
+                  <label for="phone"
+                    >Phone <span class="req" aria-hidden="true">*</span></label
+                  >
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    autocomplete="tel"
+                    required
+                    aria-describedby="phoneErr"
+                    placeholder="+357 …"
+                  />
+                  <p class="field__err" id="phoneErr" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="email"
+                  >Email <span class="req" aria-hidden="true">*</span></label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                  aria-describedby="emailErr"
+                />
+                <p class="field__err" id="emailErr" role="alert"></p>
+              </div>
+
+              <div class="field-row field-row--3">
+                <div class="field">
+                  <label for="date"
+                    >Date <span class="req" aria-hidden="true">*</span></label
+                  >
+                  <input
+                    type="date"
+                    id="date"
+                    name="date"
+                    required
+                    aria-describedby="dateErr"
+                  />
+                  <p class="field__err" id="dateErr" role="alert"></p>
+                </div>
+                <div class="field">
+                  <label for="time"
+                    >Time <span class="req" aria-hidden="true">*</span></label
+                  >
+                  <select
+                    id="time"
+                    name="time"
+                    required
+                    aria-describedby="timeErr"
+                  >
+                    <option value="">Select…</option>
+                    <option value="12:30">12:30</option>
+                    <option value="13:00">13:00</option>
+                    <option value="13:30">13:30</option>
+                    <option value="14:00">14:00</option>
+                    <option value="18:00">18:00</option>
+                    <option value="18:30">18:30</option>
+                    <option value="19:00">19:00</option>
+                    <option value="19:30">19:30</option>
+                    <option value="20:00">20:00</option>
+                    <option value="20:30">20:30</option>
+                    <option value="21:00">21:00</option>
+                    <option value="21:30">21:30</option>
+                  </select>
+                  <p class="field__err" id="timeErr" role="alert"></p>
+                </div>
+                <div class="field">
+                  <label for="guests"
+                    >Guests <span class="req" aria-hidden="true">*</span></label
+                  >
+                  <select
+                    id="guests"
+                    name="guests"
+                    required
+                    aria-describedby="guestsErr"
+                  >
+                    <option value="">Select…</option>
+                    <option value="1">1 guest</option>
+                    <option value="2">2 guests</option>
+                    <option value="3">3 guests</option>
+                    <option value="4">4 guests</option>
+                    <option value="5">5 guests</option>
+                    <option value="6">6 guests</option>
+                    <option value="7">7 guests</option>
+                    <option value="8">8 guests</option>
+                  </select>
+                  <p class="field__err" id="guestsErr" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="notes"
+                  >Special requests <span class="opt">(optional)</span></label
+                >
+                <textarea
+                  id="notes"
+                  name="notes"
+                  rows="4"
+                  placeholder="Allergies, a birthday, a table away from the door…"
+                ></textarea>
+                <p class="field__hint">
+                  Please list any allergies here. We will confirm what we can
+                  adapt.
+                </p>
+              </div>
+
+              <button class="btn btn--primary btn--block" type="submit">
+                Request reservation
+              </button>
+
+              <p
+                class="form__status"
+                id="formStatus"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
+          </div>
+
+          <aside class="res__side">
+            <figure class="res__media reveal">
+              <img
+                src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=800&h=600&q=72"
+                srcset="
+                  https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=800&h=600&q=72    800w,
+                  https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=1600&h=1200&q=72 1600w
+                "
+                sizes="(min-width:1000px) 32vw, 90vw"
+                alt="The bar counter with pendant lights above it"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+
+            <div class="card reveal reveal--d1">
+              <h2 class="card__h">Good to know</h2>
+              <ul class="ticks" role="list">
+                <li>Your table is held for the whole evening.</li>
+                <li>We hold tables 20 minutes past the booked time.</li>
+                <li>Parties of 9 or more: please call.</li>
+                <li>The terrace cannot be reserved — it is first come.</li>
+                <li>Children are welcome; we have three high chairs.</li>
+              </ul>
+            </div>
+
+            <div class="card reveal reveal--d2">
+              <h2 class="card__h">Hours</h2>
+              <dl class="hours">
+                <div class="hours__row">
+                  <dt>Tuesday – Thursday</dt>
+                  <dd>18:00 – 23:00</dd>
+                </div>
+                <div class="hours__row">
+                  <dt>Friday – Saturday</dt>
+                  <dd>12:30 – 15:00, 18:00 – 00:00</dd>
+                </div>
+                <div class="hours__row">
+                  <dt>Sunday</dt>
+                  <dd>12:30 – 17:00</dd>
+                </div>
+                <div class="hours__row">
+                  <dt>Monday</dt>
+                  <dd>Closed</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="card reveal reveal--d2">
+              <h2 class="card__h">Find us</h2>
+              <address class="card__address">
+                14 Odos Ippokratous<br />Neapolis, Limassol 3106, Cyprus<br /><br />
+                <a href="tel:+35725761480">+357 25 761 480</a><br />
+                <a href="mailto:reservations@elaia-cy.example"
+                  >reservations@elaia-cy.example</a
+                >
+              </address>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <p class="brand brand--footer">
+            <span class="brand__name">Elaia</span
+            ><span class="brand__sub">Limassol</span>
+          </p>
+          <p class="footer__blurb">
+            Modern Mediterranean cooking on the Limassol seafront. Family-run
+            since 2011, built on Cypriot produce and a short, seasonal menu.
+          </p>
+          <ul class="social" role="list">
+            <li>
+              <a href="#" aria-label="Elaia on Instagram">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle
+                    cx="17.2"
+                    cy="6.8"
+                    r="1.1"
+                    fill="currentColor"
+                    stroke="none"
+                  /></svg
+              ></a>
+            </li>
+            <li>
+              <a href="#" aria-label="Elaia on Facebook">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M14.6 8.4H17V5.1h-2.4a3.5 3.5 0 0 0-3.5 3.5v2.3H8.8v3.3h2.3V21h3.4v-6.8H17l.5-3.3h-2.9V9.1a.7.7 0 0 1 .7-.7Z"
+                  /></svg
+              ></a>
+            </li>
+            <li>
+              <a href="#" aria-label="Elaia on TripAdvisor">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <circle cx="7.3" cy="12" r="4.3" />
+                  <circle cx="16.7" cy="12" r="4.3" />
+                  <circle
+                    cx="7.3"
+                    cy="12"
+                    r="1.3"
+                    fill="currentColor"
+                    stroke="none"
+                  />
+                  <circle
+                    cx="16.7"
+                    cy="12"
+                    r="1.3"
+                    fill="currentColor"
+                    stroke="none"
+                  /></svg
+              ></a>
+            </li>
+          </ul>
+        </div>
+
+        <nav class="footer__col" aria-label="Footer">
+          <h2 class="footer__h">Explore</h2>
+          <ul role="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h2 class="footer__h">Find us</h2>
+          <address class="footer__address">
+            14 Odos Ippokratous<br />Neapolis, Limassol 3106, Cyprus<br /><br />
+            <a href="tel:+35725761480">+357 25 761 480</a><br />
+            <a href="mailto:reservations@elaia-cy.example"
+              >reservations@elaia-cy.example</a
+            >
+          </address>
+        </div>
+
+        <div class="footer__col">
+          <h2 class="footer__h">Hours</h2>
+          <dl class="fhours">
+            <div class="fhours__row">
+              <dt>Tuesday – Thursday</dt>
+              <dd>18:00 – 23:00</dd>
+            </div>
+            <div class="fhours__row">
+              <dt>Friday – Saturday</dt>
+              <dd>12:30 – 15:00, 18:00 – 00:00</dd>
+            </div>
+            <div class="fhours__row">
+              <dt>Sunday</dt>
+              <dd>12:30 – 17:00</dd>
+            </div>
+            <div class="fhours__row">
+              <dt>Monday</dt>
+              <dd>Closed</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="container footer__base">
+        <p>
+          &copy; <span id="year">2026</span> Elaia, Limassol. All rights
+          reserved.
+        </p>
+        <p class="footer__credit">Site by <a href="#">Barrie</a></p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

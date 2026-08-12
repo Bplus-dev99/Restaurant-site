@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Menu — Elaia | Mediterranean Restaurant, Limassol</title>
+    <meta
+      name="description"
+      content="The seasonal menu at Elaia, Limassol: meze and starters, charcoal mains, daily seafood, vegetarian dishes, desserts and a Cypriot wine list. Prices in euro, VAT included."
+    />
+    <meta name="theme-color" content="#faf7f1" />
+    <link rel="canonical" href="https://elaia-cy.example/menu.html" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="script.js" />
+
+    <!-- Open Graph: controls the preview card when the link is shared -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Elaia" />
+    <meta
+      property="og:title"
+      content="Menu — Elaia | Mediterranean Restaurant, Limassol"
+    />
+    <meta
+      property="og:description"
+      content="The seasonal menu at Elaia, Limassol: meze and starters, charcoal mains, daily seafood, vegetarian dishes, desserts and a Cypriot wine list. Prices in euro, VAT included."
+    />
+    <meta property="og:url" content="https://elaia-cy.example/menu.html" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header" id="siteHeader">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html" aria-label="Elaia — home">
+          <span class="brand__name">Elaia</span
+          ><span class="brand__sub">Limassol</span>
+        </a>
+
+        <button
+          class="nav__toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="navMenu"
+          aria-label="Open menu"
+        >
+          <span class="nav__bar"></span>
+          <span class="nav__bar"></span>
+          <span class="nav__bar"></span>
+        </button>
+
+        <div class="nav__panel" id="navMenu">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Home</a></li>
+            <li>
+              <a
+                href="menu.html"
+                class="nav__link is-current"
+                aria-current="page"
+                >Menu</a
+              >
+            </li>
+            <li><a href="about.html" class="nav__link">About</a></li>
+            <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+            <li>
+              <a href="reservations.html" class="nav__link">Reservations</a>
+            </li>
+            <li><a href="contact.html" class="nav__link">Contact</a></li>
+          </ul>
+          <a class="btn btn--primary btn--sm nav__cta" href="reservations.html"
+            >Reserve a table</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="pagehero">
+        <div class="pagehero__media">
+          <img
+            src="https://images.unsplash.com/photo-1748540459503-19efc015143b?auto=format&fit=crop&w=1600&h=900&q=72"
+            srcset="
+              https://images.unsplash.com/photo-1748540459503-19efc015143b?auto=format&fit=crop&w=1600&h=900&q=72  1600w,
+              https://images.unsplash.com/photo-1748540459503-19efc015143b?auto=format&fit=crop&w=3200&h=1800&q=72 3200w
+            "
+            sizes="100vw"
+            alt="A table of shared plates ready to be served"
+            width="1600"
+            height="900"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+        <div class="container pagehero__inner">
+          <p class="eyebrow">Menu</p>
+          <h1>What we are cooking.</h1>
+          <p class="pagehero__lede">
+            The menu changes with the market, so treat this as a strong
+            indication rather than a promise. Printed fresh each morning.
+          </p>
+        </div>
+      </section>
+
+      <nav class="menu-nav" aria-label="Menu sections">
+        <div class="container">
+          <ul class="chip-row" role="list">
+            <li><a class="chip" href="#starters">Starters</a></li>
+            <li><a class="chip" href="#mains">Main Courses</a></li>
+            <li><a class="chip" href="#seafood">From the Sea</a></li>
+            <li><a class="chip" href="#vegetarian">Vegetarian</a></li>
+            <li><a class="chip" href="#desserts">Desserts</a></li>
+            <li><a class="chip" href="#drinks">Drinks</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="menu-page">
+        <section class="menu-block" id="starters">
+          <div class="container menu-block__grid">
+            <figure class="menu-block__media reveal">
+              <img
+                src="https://images.unsplash.com/photo-1653611540493-b3a896319fbf?auto=format&fit=crop&w=800&h=1000&q=72"
+                srcset="
+                  https://images.unsplash.com/photo-1653611540493-b3a896319fbf?auto=format&fit=crop&w=800&h=1000&q=72   800w,
+                  https://images.unsplash.com/photo-1653611540493-b3a896319fbf?auto=format&fit=crop&w=1600&h=2000&q=72 1600w
+                "
+                sizes="(min-width:1000px) 34vw, 90vw"
+                alt="A spread of meze bowls on a bare wooden table"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <div class="menu-block__body reveal reveal--d1">
+              <h2 class="menu-block__title">Starters</h2>
+              <p class="menu-block__blurb">
+                Small plates, meant for the middle of the table.
+              </p>
+              <ul class="mlist" role="list">
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">Horta & Burnt Lemon</h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;11</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Wild winter greens, charred lemon, Kalamata olive oil.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">
+                      Elaia Bread & Oil<span class="mrow__tags"
+                        ><span class="tag" title="Vegetarian"
+                          ><span aria-hidden="true">V</span
+                          ><span class="sr-only">Vegetarian</span></span
+                        ></span
+                      >
+                    </h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;7</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Sourdough baked hourly, first-press oil from the Chrysanthou
+                    mill, sea salt.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">
+                      Grilled Halloumi, Honey & Thyme<span class="mrow__tags"
+                        ><span class="tag" title="Vegetarian"
+                          ><span aria-hidden="true">V</span
+                          ><span class="sr-only">Vegetarian</span></span
+                        ></span
+                      >
+                    </h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;13</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Nine-month halloumi from Kalo Chorio, thyme honey, cracked
+                    pepper.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">Taramasalata, Whipped Cold</h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;12</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Smoked roe, potato, lemon; served with warm flatbread.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">
+                      Tomatoes & Anari<span class="mrow__tags"
+                        ><span class="tag" title="Vegetarian"
+                          ><span aria-hidden="true">V</span
+                          ><span class="sr-only">Vegetarian</span></span
+                        ></span
+                      >
+                    </h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;12</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Three varieties, fresh anari cheese, wild oregano, oil.
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="menu-block" id="mains">
+          <div class="container menu-block__grid">
+            <figure class="menu-block__media reveal">
+              <img
+                src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&h=1000&q=72"
+                srcset="
+                  https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&h=1000&q=72   800w,
+                  https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1600&h=2000&q=72 1600w
+                "
+                sizes="(min-width:1000px) 34vw, 90vw"
+                alt="Slow-roasted lamb resting before carving"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <div class="menu-block__body reveal reveal--d1">
+              <h2 class="menu-block__title">Main Courses</h2>
+              <p class="menu-block__blurb">
+                Cooked over charcoal or slowly, rarely in between.
+              </p>
+              <ul class="mlist" role="list">
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">Slow Lamb, Nine Hours</h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;32</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Troodos lamb shoulder, cracked wheat, sheep's yoghurt, mint.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">Charcoal Chicken, Lemon & Bay</h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;28</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Free-range from Pyrgos, brined overnight, grilled whole for
+                    two.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">Pork Belly & Coriander Seed</h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;26</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Afelia-style, red wine, crushed coriander, roast potato.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">Beef Short Rib, Commandaria</h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;34</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Braised four hours in Commandaria wine, celeriac, bitter
+                    leaves.
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="menu-block" id="seafood">
+          <div class="container menu-block__grid">
+            <figure class="menu-block__media reveal">
+              <img
+                src="https://images.unsplash.com/photo-1672636401225-ec3d4025a4af?auto=format&fit=crop&w=800&h=1000&q=72"
+                srcset="
+                  https://images.unsplash.com/photo-1672636401225-ec3d4025a4af?auto=format&fit=crop&w=800&h=1000&q=72   800w,
+                  https://images.unsplash.com/photo-1672636401225-ec3d4025a4af?auto=format&fit=crop&w=1600&h=2000&q=72 1600w
+                "
+                sizes="(min-width:1000px) 34vw, 90vw"
+                alt="Clams served in broth with a glass of white wine"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <div class="menu-block__body reveal reveal--d1">
+              <h2 class="menu-block__title">From the Sea</h2>
+              <p class="menu-block__blurb">
+                Landed at Zygi and Latchi. What is listed is what came in.
+              </p>
+              <ul class="mlist" role="list">
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">Clams Avgolemono</h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;19</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Local clams, egg-lemon broth, wild fennel, grilled
+                    sourdough.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">Whole Sea Bream, Charcoal</h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;9 / 100g</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Grilled on the bone, oregano, lemon, oil. Priced by weight.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">Grilled Prawns, Garlic & Ouzo</h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;24</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Head-on prawns, ouzo, parsley, plenty of bread.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">Octopus & Fava</h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;22</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Slow-cooked octopus, yellow split pea purée, caper leaves,
+                    onion.
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="menu-block" id="vegetarian">
+          <div class="container menu-block__grid">
+            <figure class="menu-block__media reveal">
+              <img
+                src="https://images.unsplash.com/photo-1680405531955-8b4981bb1b0c?auto=format&fit=crop&w=800&h=1000&q=72"
+                srcset="
+                  https://images.unsplash.com/photo-1680405531955-8b4981bb1b0c?auto=format&fit=crop&w=800&h=1000&q=72   800w,
+                  https://images.unsplash.com/photo-1680405531955-8b4981bb1b0c?auto=format&fit=crop&w=1600&h=2000&q=72 1600w
+                "
+                sizes="(min-width:1000px) 34vw, 90vw"
+                alt="A warm grain and herb dish in a white bowl"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <div class="menu-block__body reveal reveal--d1">
+              <h2 class="menu-block__title">Vegetarian</h2>
+              <p class="menu-block__blurb">
+                Not an afterthought — these run all year.
+              </p>
+              <ul class="mlist" role="list">
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">
+                      Louvi & Chard<span class="mrow__tags"
+                        ><span class="tag" title="Vegetarian"
+                          ><span aria-hidden="true">V</span
+                          ><span class="sr-only">Vegetarian</span></span
+                        >
+                        <span class="tag" title="Vegan"
+                          ><span aria-hidden="true">VG</span
+                          ><span class="sr-only">Vegan</span></span
+                        ></span
+                      >
+                    </h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;16</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Black-eyed beans, chard, lemon, olive oil. The way it is
+                    made at home.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">
+                      Aubergine, Burnt Honey & Walnut<span class="mrow__tags"
+                        ><span class="tag" title="Vegetarian"
+                          ><span aria-hidden="true">V</span
+                          ><span class="sr-only">Vegetarian</span></span
+                        ></span
+                      >
+                    </h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;18</span>
+                  </div>
+                  <p class="mrow__desc">Charred whole, split, dressed warm.</p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">
+                      Warm Grain & Herb Bowl<span class="mrow__tags"
+                        ><span class="tag" title="Vegetarian"
+                          ><span aria-hidden="true">V</span
+                          ><span class="sr-only">Vegetarian</span></span
+                        ></span
+                      >
+                    </h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;17</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Cracked wheat, whatever herbs are good, toasted seeds,
+                    yoghurt.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">
+                      Stuffed Vine Leaves<span class="mrow__tags"
+                        ><span class="tag" title="Vegetarian"
+                          ><span aria-hidden="true">V</span
+                          ><span class="sr-only">Vegetarian</span></span
+                        >
+                        <span class="tag" title="Vegan"
+                          ><span aria-hidden="true">VG</span
+                          ><span class="sr-only">Vegan</span></span
+                        ></span
+                      >
+                    </h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;14</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Rice, mint, dill, lemon; rolled each morning by Androulla.
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="menu-block" id="desserts">
+          <div class="container menu-block__grid">
+            <figure class="menu-block__media reveal">
+              <img
+                src="https://images.unsplash.com/photo-1557837201-38eaf28b3031?auto=format&fit=crop&w=800&h=1000&q=72"
+                srcset="
+                  https://images.unsplash.com/photo-1557837201-38eaf28b3031?auto=format&fit=crop&w=800&h=1000&q=72   800w,
+                  https://images.unsplash.com/photo-1557837201-38eaf28b3031?auto=format&fit=crop&w=1600&h=2000&q=72 1600w
+                "
+                sizes="(min-width:1000px) 34vw, 90vw"
+                alt="A tray of fresh summer fruit for dessert"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <div class="menu-block__body reveal reveal--d1">
+              <h2 class="menu-block__title">Desserts</h2>
+              <p class="menu-block__blurb">
+                Short, sweet, and never too sweet.
+              </p>
+              <ul class="mlist" role="list">
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">
+                      Anari, Honey & Orange<span class="mrow__tags"
+                        ><span class="tag" title="Vegetarian"
+                          ><span aria-hidden="true">V</span
+                          ><span class="sr-only">Vegetarian</span></span
+                        ></span
+                      >
+                    </h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;9</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Fresh anari cheese, thyme honey, orange in syrup.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">
+                      Loukoumades<span class="mrow__tags"
+                        ><span class="tag" title="Vegetarian"
+                          ><span aria-hidden="true">V</span
+                          ><span class="sr-only">Vegetarian</span></span
+                        ></span
+                      >
+                    </h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;10</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Fried to order, honey, cinnamon, crushed almond. Ten
+                    minutes.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">
+                      Fruit of the Week<span class="mrow__tags"
+                        ><span class="tag" title="Vegetarian"
+                          ><span aria-hidden="true">V</span
+                          ><span class="sr-only">Vegetarian</span></span
+                        >
+                        <span class="tag" title="Vegan"
+                          ><span aria-hidden="true">VG</span
+                          ><span class="sr-only">Vegan</span></span
+                        ></span
+                      >
+                    </h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;8</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Whatever is at its best, plated simply. Ask your server.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">
+                      Mahalepi & Rosewater<span class="mrow__tags"
+                        ><span class="tag" title="Vegetarian"
+                          ><span aria-hidden="true">V</span
+                          ><span class="sr-only">Vegetarian</span></span
+                        ></span
+                      >
+                    </h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;9</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Set milk pudding, rosewater syrup, pistachio.
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="menu-block" id="drinks">
+          <div class="container menu-block__grid">
+            <figure class="menu-block__media reveal">
+              <img
+                src="https://images.unsplash.com/photo-1534234757579-8ad69d218ad4?auto=format&fit=crop&w=800&h=1000&q=72"
+                srcset="
+                  https://images.unsplash.com/photo-1534234757579-8ad69d218ad4?auto=format&fit=crop&w=800&h=1000&q=72   800w,
+                  https://images.unsplash.com/photo-1534234757579-8ad69d218ad4?auto=format&fit=crop&w=1600&h=2000&q=72 1600w
+                "
+                sizes="(min-width:1000px) 34vw, 90vw"
+                alt="Cyprus coffee served in a small white cup"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <div class="menu-block__body reveal reveal--d1">
+              <h2 class="menu-block__title">Drinks</h2>
+              <p class="menu-block__blurb">
+                A Cypriot-leaning list. Every wine below is available by the
+                glass.
+              </p>
+              <ul class="mlist" role="list">
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">Xynisteri, Vasa Vineyards</h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;7 / 32</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Dry white, citrus and stone. Glass 7 / Bottle 32
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">Maratheftiko, Tsiakkas</h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;9 / 42</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Indigenous red, dark fruit, soft tannin. Glass 9 / Bottle 42
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">Commandaria, Aged 8 Years</h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;8</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Dessert wine, served in 50ml. The oldest named wine in the
+                    world.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">
+                      Cyprus Coffee<span class="mrow__tags"
+                        ><span class="tag" title="Vegetarian"
+                          ><span aria-hidden="true">V</span
+                          ><span class="sr-only">Vegetarian</span></span
+                        >
+                        <span class="tag" title="Vegan"
+                          ><span aria-hidden="true">VG</span
+                          ><span class="sr-only">Vegan</span></span
+                        ></span
+                      >
+                    </h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;3.5</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Ground to order. Sketo, metrio or glykys.
+                  </p>
+                </li>
+                <li class="mrow">
+                  <div class="mrow__head">
+                    <h3 class="mrow__name">Zivania, House Pour</h3>
+                    <span class="mrow__dots" aria-hidden="true"></span>
+                    <span class="mrow__price">&euro;5</span>
+                  </div>
+                  <p class="mrow__desc">
+                    Traditional grape spirit. On the house after dinner, if you
+                    ask.
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="section">
+        <div class="container notes reveal">
+          <h2 class="notes__title">Before you order</h2>
+          <ul class="notes__list" role="list">
+            <li>
+              <strong>Allergies.</strong> Tell us when you book and again when
+              you sit down. Most dishes can be adapted; we will say plainly when
+              they cannot.
+            </li>
+            <li>
+              <strong>Prices</strong> are in euro and include VAT. There is no
+              cover charge and no automatic service charge.
+            </li>
+            <li>
+              <strong>V / VG</strong> mark vegetarian and vegan dishes. Several
+              others can be made vegan — ask.
+            </li>
+            <li>
+              <strong>Fish</strong> is priced by weight and depends entirely on
+              the morning's landing.
+            </li>
+          </ul>
+          <a class="btn btn--primary" href="reservations.html"
+            >Reserve a table</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <p class="brand brand--footer">
+            <span class="brand__name">Elaia</span
+            ><span class="brand__sub">Limassol</span>
+          </p>
+          <p class="footer__blurb">
+            Modern Mediterranean cooking on the Limassol seafront. Family-run
+            since 2011, built on Cypriot produce and a short, seasonal menu.
+          </p>
+          <ul class="social" role="list">
+            <li>
+              <a href="#" aria-label="Elaia on Instagram">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle
+                    cx="17.2"
+                    cy="6.8"
+                    r="1.1"
+                    fill="currentColor"
+                    stroke="none"
+                  /></svg
+              ></a>
+            </li>
+            <li>
+              <a href="#" aria-label="Elaia on Facebook">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M14.6 8.4H17V5.1h-2.4a3.5 3.5 0 0 0-3.5 3.5v2.3H8.8v3.3h2.3V21h3.4v-6.8H17l.5-3.3h-2.9V9.1a.7.7 0 0 1 .7-.7Z"
+                  /></svg
+              ></a>
+            </li>
+            <li>
+              <a href="#" aria-label="Elaia on TripAdvisor">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <circle cx="7.3" cy="12" r="4.3" />
+                  <circle cx="16.7" cy="12" r="4.3" />
+                  <circle
+                    cx="7.3"
+                    cy="12"
+                    r="1.3"
+                    fill="currentColor"
+                    stroke="none"
+                  />
+                  <circle
+                    cx="16.7"
+                    cy="12"
+                    r="1.3"
+                    fill="currentColor"
+                    stroke="none"
+                  /></svg
+              ></a>
+            </li>
+          </ul>
+        </div>
+
+        <nav class="footer__col" aria-label="Footer">
+          <h2 class="footer__h">Explore</h2>
+          <ul role="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h2 class="footer__h">Find us</h2>
+          <address class="footer__address">
+            14 Odos Ippokratous<br />Neapolis, Limassol 3106, Cyprus<br /><br />
+            <a href="tel:+35725761480">+357 25 761 480</a><br />
+            <a href="mailto:reservations@elaia-cy.example"
+              >reservations@elaia-cy.example</a
+            >
+          </address>
+        </div>
+
+        <div class="footer__col">
+          <h2 class="footer__h">Hours</h2>
+          <dl class="fhours">
+            <div class="fhours__row">
+              <dt>Tuesday – Thursday</dt>
+              <dd>18:00 – 23:00</dd>
+            </div>
+            <div class="fhours__row">
+              <dt>Friday – Saturday</dt>
+              <dd>12:30 – 15:00, 18:00 – 00:00</dd>
+            </div>
+            <div class="fhours__row">
+              <dt>Sunday</dt>
+              <dd>12:30 – 17:00</dd>
+            </div>
+            <div class="fhours__row">
+              <dt>Monday</dt>
+              <dd>Closed</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="container footer__base">
+        <p>
+          &copy; <span id="year">2026</span> Elaia, Limassol. All rights
+          reserved.
+        </p>
+        <p class="footer__credit">Site by <a href="#">Barrie</a></p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

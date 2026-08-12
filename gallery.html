@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Gallery — Elaia | The Dining Room, Kitchen &amp; Dishes</title>
+    <meta
+      name="description"
+      content="Photographs of Elaia in Limassol: the converted carob-warehouse dining room, the terrace, the open kitchen and the plates that leave it."
+    />
+    <meta name="theme-color" content="#faf7f1" />
+    <link rel="canonical" href="https://elaia-cy.example/gallery.html" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="script.js" />
+
+    <!-- Open Graph: controls the preview card when the link is shared -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Elaia" />
+    <meta
+      property="og:title"
+      content="Gallery — Elaia | The Dining Room, Kitchen &amp; Dishes"
+    />
+    <meta
+      property="og:description"
+      content="Photographs of Elaia in Limassol: the converted carob-warehouse dining room, the terrace, the open kitchen and the plates that leave it."
+    />
+    <meta property="og:url" content="https://elaia-cy.example/gallery.html" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header" id="siteHeader">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html" aria-label="Elaia — home">
+          <span class="brand__name">Elaia</span
+          ><span class="brand__sub">Limassol</span>
+        </a>
+
+        <button
+          class="nav__toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="navMenu"
+          aria-label="Open menu"
+        >
+          <span class="nav__bar"></span>
+          <span class="nav__bar"></span>
+          <span class="nav__bar"></span>
+        </button>
+
+        <div class="nav__panel" id="navMenu">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Home</a></li>
+            <li><a href="menu.html" class="nav__link">Menu</a></li>
+            <li><a href="about.html" class="nav__link">About</a></li>
+            <li>
+              <a
+                href="gallery.html"
+                class="nav__link is-current"
+                aria-current="page"
+                >Gallery</a
+              >
+            </li>
+            <li>
+              <a href="reservations.html" class="nav__link">Reservations</a>
+            </li>
+            <li><a href="contact.html" class="nav__link">Contact</a></li>
+          </ul>
+          <a class="btn btn--primary btn--sm nav__cta" href="reservations.html"
+            >Reserve a table</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="pagehero pagehero--compact">
+        <div class="pagehero__media">
+          <img
+            src="https://images.unsplash.com/photo-1542181961-9590d0c79dab?auto=format&fit=crop&w=1600&h=900&q=72"
+            srcset="
+              https://images.unsplash.com/photo-1542181961-9590d0c79dab?auto=format&fit=crop&w=1600&h=900&q=72  1600w,
+              https://images.unsplash.com/photo-1542181961-9590d0c79dab?auto=format&fit=crop&w=3200&h=1800&q=72 3200w
+            "
+            sizes="100vw"
+            alt="Guests dining together in the evening"
+            width="1600"
+            height="900"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+        <div class="container pagehero__inner">
+          <p class="eyebrow">Gallery</p>
+          <h1>The room, the kitchen,<br /><em>the plates.</em></h1>
+          <p class="pagehero__lede">
+            Photographs taken during ordinary service — nothing styled, nothing
+            staged for the camera.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <ul class="gallery" role="list">
+            <li class="gitem gitem--wide reveal">
+              <button
+                class="gitem__btn"
+                type="button"
+                data-full="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1600&h=1600&q=80"
+                aria-haspopup="dialog"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1000&h=700&q=72"
+                  srcset="
+                    https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1000&h=700&q=72  1000w,
+                    https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=2000&h=1400&q=72 2000w
+                  "
+                  sizes="(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw"
+                  alt="The main dining room seen from the entrance"
+                  width="1000"
+                  height="700"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gitem__zoom" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="M15.8 15.8 20 20M11 8.6v4.8M8.6 11h4.8" />
+                  </svg>
+                </span>
+                <span class="sr-only">View larger</span>
+              </button>
+            </li>
+            <li class="gitem reveal">
+              <button
+                class="gitem__btn"
+                type="button"
+                data-full="https://images.unsplash.com/photo-1653611540493-b3a896319fbf?auto=format&fit=crop&w=1600&h=1600&q=80"
+                aria-haspopup="dialog"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1653611540493-b3a896319fbf?auto=format&fit=crop&w=800&h=800&q=72"
+                  srcset="
+                    https://images.unsplash.com/photo-1653611540493-b3a896319fbf?auto=format&fit=crop&w=800&h=800&q=72    800w,
+                    https://images.unsplash.com/photo-1653611540493-b3a896319fbf?auto=format&fit=crop&w=1600&h=1600&q=72 1600w
+                  "
+                  sizes="(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw"
+                  alt="A spread of meze bowls on a bare wooden table"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gitem__zoom" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="M15.8 15.8 20 20M11 8.6v4.8M8.6 11h4.8" />
+                  </svg>
+                </span>
+                <span class="sr-only">View larger</span>
+              </button>
+            </li>
+            <li class="gitem gitem--tall reveal">
+              <button
+                class="gitem__btn"
+                type="button"
+                data-full="https://images.unsplash.com/photo-1577106263724-2c8e03bfe9cf?auto=format&fit=crop&w=1600&h=1600&q=80"
+                aria-haspopup="dialog"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1577106263724-2c8e03bfe9cf?auto=format&fit=crop&w=700&h=1000&q=72"
+                  srcset="
+                    https://images.unsplash.com/photo-1577106263724-2c8e03bfe9cf?auto=format&fit=crop&w=700&h=1000&q=72   700w,
+                    https://images.unsplash.com/photo-1577106263724-2c8e03bfe9cf?auto=format&fit=crop&w=1400&h=2000&q=72 1400w
+                  "
+                  sizes="(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw"
+                  alt="A chef plating a course on the pass"
+                  width="700"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gitem__zoom" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="M15.8 15.8 20 20M11 8.6v4.8M8.6 11h4.8" />
+                  </svg>
+                </span>
+                <span class="sr-only">View larger</span>
+              </button>
+            </li>
+            <li class="gitem reveal">
+              <button
+                class="gitem__btn"
+                type="button"
+                data-full="https://images.unsplash.com/photo-1508424757105-b6d5ad9329d0?auto=format&fit=crop&w=1600&h=1600&q=80"
+                aria-haspopup="dialog"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1508424757105-b6d5ad9329d0?auto=format&fit=crop&w=800&h=800&q=72"
+                  srcset="
+                    https://images.unsplash.com/photo-1508424757105-b6d5ad9329d0?auto=format&fit=crop&w=800&h=800&q=72    800w,
+                    https://images.unsplash.com/photo-1508424757105-b6d5ad9329d0?auto=format&fit=crop&w=1600&h=1600&q=72 1600w
+                  "
+                  sizes="(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw"
+                  alt="Diners gathered on the terrace at Elaia"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gitem__zoom" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="M15.8 15.8 20 20M11 8.6v4.8M8.6 11h4.8" />
+                  </svg>
+                </span>
+                <span class="sr-only">View larger</span>
+              </button>
+            </li>
+            <li class="gitem reveal">
+              <button
+                class="gitem__btn"
+                type="button"
+                data-full="https://images.unsplash.com/photo-1672636401225-ec3d4025a4af?auto=format&fit=crop&w=1600&h=1600&q=80"
+                aria-haspopup="dialog"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1672636401225-ec3d4025a4af?auto=format&fit=crop&w=800&h=800&q=72"
+                  srcset="
+                    https://images.unsplash.com/photo-1672636401225-ec3d4025a4af?auto=format&fit=crop&w=800&h=800&q=72    800w,
+                    https://images.unsplash.com/photo-1672636401225-ec3d4025a4af?auto=format&fit=crop&w=1600&h=1600&q=72 1600w
+                  "
+                  sizes="(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw"
+                  alt="Clams served in broth with a glass of white wine"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gitem__zoom" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="M15.8 15.8 20 20M11 8.6v4.8M8.6 11h4.8" />
+                  </svg>
+                </span>
+                <span class="sr-only">View larger</span>
+              </button>
+            </li>
+            <li class="gitem gitem--wide reveal">
+              <button
+                class="gitem__btn"
+                type="button"
+                data-full="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=1600&h=1600&q=80"
+                aria-haspopup="dialog"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=1000&h=700&q=72"
+                  srcset="
+                    https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=1000&h=700&q=72  1000w,
+                    https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=2000&h=1400&q=72 2000w
+                  "
+                  sizes="(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw"
+                  alt="The bar counter with pendant lights above it"
+                  width="1000"
+                  height="700"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gitem__zoom" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="M15.8 15.8 20 20M11 8.6v4.8M8.6 11h4.8" />
+                  </svg>
+                </span>
+                <span class="sr-only">View larger</span>
+              </button>
+            </li>
+            <li class="gitem reveal">
+              <button
+                class="gitem__btn"
+                type="button"
+                data-full="https://images.unsplash.com/photo-1663530761401-15eefb544889?auto=format&fit=crop&w=1600&h=1600&q=80"
+                aria-haspopup="dialog"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1663530761401-15eefb544889?auto=format&fit=crop&w=800&h=800&q=72"
+                  srcset="
+                    https://images.unsplash.com/photo-1663530761401-15eefb544889?auto=format&fit=crop&w=800&h=800&q=72    800w,
+                    https://images.unsplash.com/photo-1663530761401-15eefb544889?auto=format&fit=crop&w=1600&h=1600&q=72 1600w
+                  "
+                  sizes="(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw"
+                  alt="A chef spooning sauce over a finished plate"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gitem__zoom" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="M15.8 15.8 20 20M11 8.6v4.8M8.6 11h4.8" />
+                  </svg>
+                </span>
+                <span class="sr-only">View larger</span>
+              </button>
+            </li>
+            <li class="gitem gitem--tall reveal">
+              <button
+                class="gitem__btn"
+                type="button"
+                data-full="https://images.unsplash.com/photo-1542181961-9590d0c79dab?auto=format&fit=crop&w=1600&h=1600&q=80"
+                aria-haspopup="dialog"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1542181961-9590d0c79dab?auto=format&fit=crop&w=700&h=1000&q=72"
+                  srcset="
+                    https://images.unsplash.com/photo-1542181961-9590d0c79dab?auto=format&fit=crop&w=700&h=1000&q=72   700w,
+                    https://images.unsplash.com/photo-1542181961-9590d0c79dab?auto=format&fit=crop&w=1400&h=2000&q=72 1400w
+                  "
+                  sizes="(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw"
+                  alt="Guests dining together in the evening"
+                  width="700"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gitem__zoom" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="M15.8 15.8 20 20M11 8.6v4.8M8.6 11h4.8" />
+                  </svg>
+                </span>
+                <span class="sr-only">View larger</span>
+              </button>
+            </li>
+            <li class="gitem reveal">
+              <button
+                class="gitem__btn"
+                type="button"
+                data-full="https://images.unsplash.com/photo-1554998171-89445e31c52b?auto=format&fit=crop&w=1600&h=1600&q=80"
+                aria-haspopup="dialog"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1554998171-89445e31c52b?auto=format&fit=crop&w=800&h=800&q=72"
+                  srcset="
+                    https://images.unsplash.com/photo-1554998171-89445e31c52b?auto=format&fit=crop&w=800&h=800&q=72    800w,
+                    https://images.unsplash.com/photo-1554998171-89445e31c52b?auto=format&fit=crop&w=1600&h=1600&q=72 1600w
+                  "
+                  sizes="(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw"
+                  alt="A sharing platter plated for the table"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gitem__zoom" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="M15.8 15.8 20 20M11 8.6v4.8M8.6 11h4.8" />
+                  </svg>
+                </span>
+                <span class="sr-only">View larger</span>
+              </button>
+            </li>
+            <li class="gitem reveal">
+              <button
+                class="gitem__btn"
+                type="button"
+                data-full="https://images.unsplash.com/photo-1511081692775-05d0f180a065?auto=format&fit=crop&w=1600&h=1600&q=80"
+                aria-haspopup="dialog"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1511081692775-05d0f180a065?auto=format&fit=crop&w=800&h=800&q=72"
+                  srcset="
+                    https://images.unsplash.com/photo-1511081692775-05d0f180a065?auto=format&fit=crop&w=800&h=800&q=72    800w,
+                    https://images.unsplash.com/photo-1511081692775-05d0f180a065?auto=format&fit=crop&w=1600&h=1600&q=72 1600w
+                  "
+                  sizes="(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw"
+                  alt="A table laid with glassware and linen before service"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gitem__zoom" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="M15.8 15.8 20 20M11 8.6v4.8M8.6 11h4.8" />
+                  </svg>
+                </span>
+                <span class="sr-only">View larger</span>
+              </button>
+            </li>
+            <li class="gitem reveal">
+              <button
+                class="gitem__btn"
+                type="button"
+                data-full="https://images.unsplash.com/photo-1672636401816-5baecca0d8d4?auto=format&fit=crop&w=1600&h=1600&q=80"
+                aria-haspopup="dialog"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1672636401816-5baecca0d8d4?auto=format&fit=crop&w=800&h=800&q=72"
+                  srcset="
+                    https://images.unsplash.com/photo-1672636401816-5baecca0d8d4?auto=format&fit=crop&w=800&h=800&q=72    800w,
+                    https://images.unsplash.com/photo-1672636401816-5baecca0d8d4?auto=format&fit=crop&w=1600&h=1600&q=72 1600w
+                  "
+                  sizes="(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw"
+                  alt="Grilled prawns with avocado and leaves"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gitem__zoom" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="M15.8 15.8 20 20M11 8.6v4.8M8.6 11h4.8" />
+                  </svg>
+                </span>
+                <span class="sr-only">View larger</span>
+              </button>
+            </li>
+            <li class="gitem reveal">
+              <button
+                class="gitem__btn"
+                type="button"
+                data-full="https://images.unsplash.com/photo-1507914464562-6ff4ac29692f?auto=format&fit=crop&w=1600&h=1600&q=80"
+                aria-haspopup="dialog"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1507914464562-6ff4ac29692f?auto=format&fit=crop&w=800&h=800&q=72"
+                  srcset="
+                    https://images.unsplash.com/photo-1507914464562-6ff4ac29692f?auto=format&fit=crop&w=800&h=800&q=72    800w,
+                    https://images.unsplash.com/photo-1507914464562-6ff4ac29692f?auto=format&fit=crop&w=1600&h=1600&q=72 1600w
+                  "
+                  sizes="(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw"
+                  alt="A guest raising a glass at the table"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gitem__zoom" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="M15.8 15.8 20 20M11 8.6v4.8M8.6 11h4.8" />
+                  </svg>
+                </span>
+                <span class="sr-only">View larger</span>
+              </button>
+            </li>
+            <li class="gitem reveal">
+              <button
+                class="gitem__btn"
+                type="button"
+                data-full="https://images.unsplash.com/photo-1591120583691-49d2741e55da?auto=format&fit=crop&w=1600&h=1600&q=80"
+                aria-haspopup="dialog"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1591120583691-49d2741e55da?auto=format&fit=crop&w=800&h=800&q=72"
+                  srcset="
+                    https://images.unsplash.com/photo-1591120583691-49d2741e55da?auto=format&fit=crop&w=800&h=800&q=72    800w,
+                    https://images.unsplash.com/photo-1591120583691-49d2741e55da?auto=format&fit=crop&w=1600&h=1600&q=72 1600w
+                  "
+                  sizes="(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw"
+                  alt="A saffron-hued dish in a white ceramic bowl"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gitem__zoom" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="M15.8 15.8 20 20M11 8.6v4.8M8.6 11h4.8" />
+                  </svg>
+                </span>
+                <span class="sr-only">View larger</span>
+              </button>
+            </li>
+            <li class="gitem gitem--wide reveal">
+              <button
+                class="gitem__btn"
+                type="button"
+                data-full="https://images.unsplash.com/photo-1566554273541-37a9ca77b91f?auto=format&fit=crop&w=1600&h=1600&q=80"
+                aria-haspopup="dialog"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1566554273541-37a9ca77b91f?auto=format&fit=crop&w=1000&h=700&q=72"
+                  srcset="
+                    https://images.unsplash.com/photo-1566554273541-37a9ca77b91f?auto=format&fit=crop&w=1000&h=700&q=72  1000w,
+                    https://images.unsplash.com/photo-1566554273541-37a9ca77b91f?auto=format&fit=crop&w=2000&h=1400&q=72 2000w
+                  "
+                  sizes="(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw"
+                  alt="A cook breaking down vegetables at the prep bench"
+                  width="1000"
+                  height="700"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gitem__zoom" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="M15.8 15.8 20 20M11 8.6v4.8M8.6 11h4.8" />
+                  </svg>
+                </span>
+                <span class="sr-only">View larger</span>
+              </button>
+            </li>
+            <li class="gitem reveal">
+              <button
+                class="gitem__btn"
+                type="button"
+                data-full="https://images.unsplash.com/photo-1608480695771-c4bb16a829d1?auto=format&fit=crop&w=1600&h=1600&q=80"
+                aria-haspopup="dialog"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1608480695771-c4bb16a829d1?auto=format&fit=crop&w=800&h=800&q=72"
+                  srcset="
+                    https://images.unsplash.com/photo-1608480695771-c4bb16a829d1?auto=format&fit=crop&w=800&h=800&q=72    800w,
+                    https://images.unsplash.com/photo-1608480695771-c4bb16a829d1?auto=format&fit=crop&w=1600&h=1600&q=72 1600w
+                  "
+                  sizes="(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw"
+                  alt="A savoury tart served on a blue and white plate"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gitem__zoom" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="M15.8 15.8 20 20M11 8.6v4.8M8.6 11h4.8" />
+                  </svg>
+                </span>
+                <span class="sr-only">View larger</span>
+              </button>
+            </li>
+            <li class="gitem reveal">
+              <button
+                class="gitem__btn"
+                type="button"
+                data-full="https://images.unsplash.com/photo-1621494268492-d01b98eba7e4?auto=format&fit=crop&w=1600&h=1600&q=80"
+                aria-haspopup="dialog"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1621494268492-d01b98eba7e4?auto=format&fit=crop&w=800&h=800&q=72"
+                  srcset="
+                    https://images.unsplash.com/photo-1621494268492-d01b98eba7e4?auto=format&fit=crop&w=800&h=800&q=72    800w,
+                    https://images.unsplash.com/photo-1621494268492-d01b98eba7e4?auto=format&fit=crop&w=1600&h=1600&q=72 1600w
+                  "
+                  sizes="(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw"
+                  alt="A guest eating a plated course at the table"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gitem__zoom" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="M15.8 15.8 20 20M11 8.6v4.8M8.6 11h4.8" />
+                  </svg>
+                </span>
+                <span class="sr-only">View larger</span>
+              </button>
+            </li>
+          </ul>
+          <p class="gallery__note">
+            Select any photograph to view it larger. Press <kbd>Esc</kbd> to
+            close.
+          </p>
+        </div>
+      </section>
+
+      <!-- Lightbox. Hidden until JS opens it; if JS fails the thumbnails simply
+     stay as thumbnails and nothing breaks. -->
+      <div
+        class="lightbox"
+        id="lightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Enlarged photograph"
+        hidden
+      >
+        <button
+          class="lightbox__close"
+          id="lightboxClose"
+          type="button"
+          aria-label="Close"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M6 6l12 12M18 6 6 18" />
+          </svg>
+        </button>
+        <figure class="lightbox__figure">
+          <img id="lightboxImg" src="" alt="" />
+        </figure>
+      </div>
+
+      <section class="cta-band">
+        <div class="container cta-band__inner reveal">
+          <h2>See it in person.</h2>
+          <p>Photographs only get you so far.</p>
+          <div class="cta-band__actions">
+            <a class="btn btn--light" href="reservations.html"
+              >Reserve a table</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <p class="brand brand--footer">
+            <span class="brand__name">Elaia</span
+            ><span class="brand__sub">Limassol</span>
+          </p>
+          <p class="footer__blurb">
+            Modern Mediterranean cooking on the Limassol seafront. Family-run
+            since 2011, built on Cypriot produce and a short, seasonal menu.
+          </p>
+          <ul class="social" role="list">
+            <li>
+              <a href="#" aria-label="Elaia on Instagram">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle
+                    cx="17.2"
+                    cy="6.8"
+                    r="1.1"
+                    fill="currentColor"
+                    stroke="none"
+                  /></svg
+              ></a>
+            </li>
+            <li>
+              <a href="#" aria-label="Elaia on Facebook">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M14.6 8.4H17V5.1h-2.4a3.5 3.5 0 0 0-3.5 3.5v2.3H8.8v3.3h2.3V21h3.4v-6.8H17l.5-3.3h-2.9V9.1a.7.7 0 0 1 .7-.7Z"
+                  /></svg
+              ></a>
+            </li>
+            <li>
+              <a href="#" aria-label="Elaia on TripAdvisor">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <circle cx="7.3" cy="12" r="4.3" />
+                  <circle cx="16.7" cy="12" r="4.3" />
+                  <circle
+                    cx="7.3"
+                    cy="12"
+                    r="1.3"
+                    fill="currentColor"
+                    stroke="none"
+                  />
+                  <circle
+                    cx="16.7"
+                    cy="12"
+                    r="1.3"
+                    fill="currentColor"
+                    stroke="none"
+                  /></svg
+              ></a>
+            </li>
+          </ul>
+        </div>
+
+        <nav class="footer__col" aria-label="Footer">
+          <h2 class="footer__h">Explore</h2>
+          <ul role="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h2 class="footer__h">Find us</h2>
+          <address class="footer__address">
+            14 Odos Ippokratous<br />Neapolis, Limassol 3106, Cyprus<br /><br />
+            <a href="tel:+35725761480">+357 25 761 480</a><br />
+            <a href="mailto:reservations@elaia-cy.example"
+              >reservations@elaia-cy.example</a
+            >
+          </address>
+        </div>
+
+        <div class="footer__col">
+          <h2 class="footer__h">Hours</h2>
+          <dl class="fhours">
+            <div class="fhours__row">
+              <dt>Tuesday – Thursday</dt>
+              <dd>18:00 – 23:00</dd>
+            </div>
+            <div class="fhours__row">
+              <dt>Friday – Saturday</dt>
+              <dd>12:30 – 15:00, 18:00 – 00:00</dd>
+            </div>
+            <div class="fhours__row">
+              <dt>Sunday</dt>
+              <dd>12:30 – 17:00</dd>
+            </div>
+            <div class="fhours__row">
+              <dt>Monday</dt>
+              <dd>Closed</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="container footer__base">
+        <p>
+          &copy; <span id="year">2026</span> Elaia, Limassol. All rights
+          reserved.
+        </p>
+        <p class="footer__credit">Site by <a href="#">Barrie</a></p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
